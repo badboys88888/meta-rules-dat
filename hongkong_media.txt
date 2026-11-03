@@ -38,4 +38,5 @@ DOMAIN-SUFFIX,mytvsuperlimited.sc.omtrdc.net
 DOMAIN,api.viu.now.com
 DOMAIN,seaovers.live
 DOMAIN-KEYWORD,mytvsuper
+DOMAIN-KEYWORD,tvb
 
