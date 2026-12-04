@@ -47,9 +47,7 @@ DOMAIN,seaovers.live
 DOMAIN-KEYWORD,mytvsuper
 DOMAIN-KEYWORD,tvb
 # 2026-12-05 新增
-DOMAIN-KEYWORD,rthktv
-DOMAIN-KEYWORD,rthkradio
-DOMAIN,apip01.rthk.hk
+DOMAIN-KEYWORD,rthk
 DOMAIN,rthkauthtoken.azurewebsites.net
 DOMAIN-SUFFIX,mediatech-ssc.net
 DOMAIN-KEYWORD,nowtv
