@@ -51,3 +51,4 @@ DOMAIN-KEYWORD,rthk
 DOMAIN,rthkauthtoken.azurewebsites.net
 DOMAIN-SUFFIX,mediatech-ssc.net
 DOMAIN-KEYWORD,nowtv
+DOMAIN-KEYWORD,youbora
